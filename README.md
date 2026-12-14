@@ -1,4 +1,4 @@
-# ✦ CareerCraft AI – Personalized Career Content Generator
+# ✦  AI – Personalized Career Content Generator
 
 ### Build Your Career. Discover Your Potential. Shape Your Future.
 
